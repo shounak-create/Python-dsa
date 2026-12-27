@@ -5,11 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="2149a769-fd78-4bff-8cf6-dc0fa146cc6d" name="Changes" comment="backed log cleared">
-      <change afterPath="$PROJECT_DIR$/Binary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/linked.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/recursion.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/strings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/recursion.py" beforeDir="false" afterPath="$PROJECT_DIR$/recursion.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,28 +45,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Python.Binary-tree.executor": "Run",
-    "Python.Linkedlist-5-problems.executor": "Run",
-    "Python.Linkedlist.executor": "Run",
-    "Python.TwoSum.executor": "Run",
-    "Python.check_sorted.executor": "Run",
-    "Python.find_cycle.executor": "Run",
-    "Python.find_missing.executor": "Run",
-    "Python.hashmappattern.executor": "Run",
-    "Python.merge_2_list.executor": "Run",
-    "Python.next_greater.executor": "Run",
-    "Python.recursion.executor": "Run",
-    "Python.remove_duplicate.executor": "Run",
-    "Python.return_middle(Linkedlist).executor": "Run",
-    "Python.reversing-list.executor": "Run",
-    "Python.strings.executor": "Run",
-    "Python.valid_parenthesis.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.Binary-tree.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Linkedlist-5-problems.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Linkedlist.executor&quot;: &quot;Run&quot;,
+    &quot;Python.TwoSum.executor&quot;: &quot;Run&quot;,
+    &quot;Python.check_sorted.executor&quot;: &quot;Run&quot;,
+    &quot;Python.find_cycle.executor&quot;: &quot;Run&quot;,
+    &quot;Python.find_missing.executor&quot;: &quot;Run&quot;,
+    &quot;Python.hashmappattern.executor&quot;: &quot;Run&quot;,
+    &quot;Python.merge_2_list.executor&quot;: &quot;Run&quot;,
+    &quot;Python.next_greater.executor&quot;: &quot;Run&quot;,
+    &quot;Python.recursion.executor&quot;: &quot;Run&quot;,
+    &quot;Python.remove_duplicate.executor&quot;: &quot;Run&quot;,
+    &quot;Python.return_middle(Linkedlist).executor&quot;: &quot;Run&quot;,
+    &quot;Python.reversing-list.executor&quot;: &quot;Run&quot;,
+    &quot;Python.strings.executor&quot;: &quot;Run&quot;,
+    &quot;Python.valid_parenthesis.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -239,7 +235,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795011709176</updated>
     </task>
-    <option name="localTasksCounter" value="20" />
+    <task id="LOCAL-00020" summary="backed log cleared">
+      <option name="closed" value="true" />
+      <created>1798348401495</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1798348401495</updated>
+    </task>
+    <option name="localTasksCounter" value="21" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
