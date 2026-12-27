@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2149a769-fd78-4bff-8cf6-dc0fa146cc6d" name="Changes" comment="changes in the binary-tree.py">
-      <change afterPath="$PROJECT_DIR$/TwoSum.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hashmappattern.py" afterDir="false" />
+    <list default="true" id="2149a769-fd78-4bff-8cf6-dc0fa146cc6d" name="Changes" comment="backed log cleared">
+      <change afterPath="$PROJECT_DIR$/Binary.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/linked.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/recursion.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/strings.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/graphs.py" beforeDir="false" afterPath="$PROJECT_DIR$/graphs.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,9 +61,11 @@
     "Python.hashmappattern.executor": "Run",
     "Python.merge_2_list.executor": "Run",
     "Python.next_greater.executor": "Run",
+    "Python.recursion.executor": "Run",
     "Python.remove_duplicate.executor": "Run",
     "Python.return_middle(Linkedlist).executor": "Run",
     "Python.reversing-list.executor": "Run",
+    "Python.strings.executor": "Run",
     "Python.valid_parenthesis.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master"
@@ -228,7 +231,15 @@
       <option name="project" value="LOCAL" />
       <updated>1784001078189</updated>
     </task>
-    <option name="localTasksCounter" value="19" />
+    <task id="LOCAL-00019" summary="backed log cleared">
+      <option name="closed" value="true" />
+      <created>1795011709176</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1795011709176</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -268,6 +279,7 @@
     <MESSAGE value="implemented linkedlist" />
     <MESSAGE value="Binary tree implemented" />
     <MESSAGE value="changes in the binary-tree.py" />
-    <option name="LAST_COMMIT_MESSAGE" value="changes in the binary-tree.py" />
+    <MESSAGE value="backed log cleared" />
+    <option name="LAST_COMMIT_MESSAGE" value="backed log cleared" />
   </component>
 </project>
